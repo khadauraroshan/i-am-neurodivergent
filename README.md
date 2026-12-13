@@ -70,7 +70,7 @@ Two ways in. Both are free, and neither needs a diagnosis.
 
 ### Door 1: paste this, you're done (about 30 seconds)
 
-Nothing to tick. This is a good default for most brains. Copy the box, then paste it into your AI's custom instructions: **Claude** Settings → Profile, **ChatGPT** Settings → Personalization → Custom instructions, **Gemini** Settings → Saved info. Start a new chat. [Steps with pictures for every app](INSTALL.md).
+Nothing to tick. This is a good default for most brains. Copy the box, then paste it into your AI's custom instructions: **Claude** Settings → Profile, **ChatGPT** Settings → Personalization → Custom instructions, **Gemini** Gems → New Gem → Instructions. Start a new chat. [Steps with pictures for every app](INSTALL.md).
 
 ```text
 How to answer me (never guess needs from a label; use what's here):
