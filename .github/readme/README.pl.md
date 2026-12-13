@@ -7,7 +7,7 @@
 <h1 align="center">i am neurodivergent</h1>
 
 <p align="center">
-  <strong>Powiedz swojej AI, czego potrzebujesz. Spotyka się z tobą tam, gdzie jesteś.</strong><br>
+  <strong>AI nie wie, jak rozmawiać z osobami neuroatypowymi. To jej to uczy.</strong><br>
   Odpowiedzi, które działają tak jak twój mózg. W Claude, ChatGPT, Gemini i narzędziach do programowania.<br>
   Dla mózgów autystycznych, z ADHD, AuDHD, PDA, dysleksją, dyspraksją i wielu innych. Diagnoza nie jest potrzebna. Za darmo.
 </p>

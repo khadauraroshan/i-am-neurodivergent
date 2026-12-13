@@ -7,7 +7,7 @@
 <h1 align="center">i am neurodivergent</h1>
 
 <p align="center">
-  <strong>AI에게 필요한 걸 말해 주세요. AI가 지금의 나에게 맞춰 줘요.</strong><br>
+  <strong>AI는 신경다양성을 가진 사람과 어떻게 말해야 하는지 모릅니다. 이것이 가르쳐 줍니다.</strong><br>
   Claude, ChatGPT, Gemini, 코딩 도구에서 내 뇌가 작동하는 방식에 맞는 답을 받을 수 있어요.<br>
   ADHD, 자폐, AuDHD, PDA, 난독, 발달성 협응장애 등 다양한 뇌를 위해 만들었어요. 진단은 필요 없어요. 무료예요.
 </p>

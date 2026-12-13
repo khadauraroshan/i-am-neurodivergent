@@ -5,7 +5,7 @@
 <h1 align="center">i am neurodivergent</h1>
 
 <p align="center">
-  <strong>Tell your AI what you need. It meets you where you are.</strong><br>
+  <strong>AI doesn't know how to talk to neurodivergent people. This teaches it.</strong><br>
   Answers that work the way your brain does, in Claude, ChatGPT, Gemini and coding tools.<br>
   For ADHD, autistic, AuDHD, PDA, dyslexic, dyspraxic and many more brains. No diagnosis needed. Free.
 </p>

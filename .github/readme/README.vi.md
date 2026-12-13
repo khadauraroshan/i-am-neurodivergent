@@ -7,7 +7,7 @@
 <h1 align="center">i am neurodivergent</h1>
 
 <p align="center">
-  <strong>Hãy nói với AI của bạn điều bạn cần. Nó điều chỉnh theo đúng tình trạng của bạn lúc này.</strong><br>
+  <strong>AI không biết cách nói chuyện với người thần kinh đa dạng. Đây là cách dạy nó.</strong><br>
   Câu trả lời hợp với cách bộ não bạn hoạt động, trong Claude, ChatGPT, Gemini và các công cụ lập trình.<br>
   Dành cho bộ não ADHD, tự kỷ, AuDHD, PDA, khó đọc, khó phối hợp vận động và nhiều kiểu khác nữa. Không cần chẩn đoán. Miễn phí.
 </p>

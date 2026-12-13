@@ -7,7 +7,7 @@
 <h1 align="center">i am neurodivergent</h1>
 
 <p align="center">
-  <strong>Di' alla tua IA di cosa hai bisogno. Ti viene incontro lì dove sei.</strong><br>
+  <strong>L'IA non sa come parlare alle persone neurodivergenti. Questo glielo insegna.</strong><br>
   Risposte che funzionano come funziona il tuo cervello, in Claude, ChatGPT, Gemini e negli strumenti per programmare.<br>
   Per cervelli con ADHD, autistici, AuDHD, PDA, dislessici, disprattici e molti altri. Non serve una diagnosi. Gratis.
 </p>

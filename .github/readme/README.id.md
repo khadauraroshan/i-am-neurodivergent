@@ -7,7 +7,7 @@
 <h1 align="center">i am neurodivergent</h1>
 
 <p align="center">
-  <strong>Beri tahu AI-mu apa yang kamu butuhkan. AI-mu menyesuaikan diri dengan kondisimu saat ini.</strong><br>
+  <strong>AI tidak tahu cara berbicara dengan orang neurodivergen. Ini mengajarinya.</strong><br>
   Jawaban yang cocok dengan cara kerja otakmu, di Claude, ChatGPT, Gemini, dan alat coding.<br>
   Untuk otak ADHD, autis, AuDHD, PDA, disleksia, dispraksia, dan banyak lagi. Tidak perlu diagnosis. Gratis.
 </p>

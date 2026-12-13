@@ -7,7 +7,7 @@
 <h1 align="center">i am neurodivergent</h1>
 
 <p align="center">
-  <strong>Sabihin sa AI mo kung ano ang kailangan mo. Sasabayan ka nito kung nasaan ka man.</strong><br>
+  <strong>Hindi alam ng AI kung paano makipag-usap sa mga neurodivergent. Ito ang nagtuturo sa kanya.</strong><br>
   Mga sagot na tugma sa paraan ng pagtakbo ng utak mo, sa Claude, ChatGPT, Gemini at mga coding tool.<br>
   Para sa mga utak na ADHD, autistic, AuDHD, PDA, dyslexic, dyspraxic at marami pang iba. Hindi kailangan ng diagnosis. Libre.
 </p>

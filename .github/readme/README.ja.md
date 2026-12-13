@@ -7,7 +7,7 @@
 <h1 align="center">i am neurodivergent</h1>
 
 <p align="center">
-  <strong>必要なことをAIに伝えてください。AIが、今のあなたに合わせます。</strong><br>
+  <strong>AIは、ニューロダイバージェントの人との話し方を知りません。これがそれを教えます。</strong><br>
   Claude、ChatGPT、Gemini、コーディングツールで、あなたの脳の働き方に合った答えが返ってきます。<br>
   ADHD、自閉スペクトラム、AuDHD、PDA、ディスレクシア、ディスプラクシアなど、さまざまな脳のためのものです。診断は要りません。無料です。
 </p>

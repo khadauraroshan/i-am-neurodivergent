@@ -7,7 +7,7 @@
 <h1 align="center">i am neurodivergent</h1>
 
 <p align="center">
-  <strong>Yapay zekâna neye ihtiyacın olduğunu söyle. Seni olduğun gibi karşılar.</strong><br>
+  <strong>Yapay zekâ, nörodivergent insanlarla nasıl konuşacağını bilmiyor. Bu ona öğretiyor.</strong><br>
   Beyninin çalıştığı şekilde işleyen yanıtlar: Claude, ChatGPT, Gemini ve kodlama araçlarında.<br>
   DEHB'li (ADHD), otistik, AuDHD'li, PDA'lı, disleksik, dispraksik ve daha pek çok beyin için. Tanı gerekmez. Ücretsiz.
 </p>

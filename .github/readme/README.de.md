@@ -7,7 +7,7 @@
 <h1 align="center">i am neurodivergent</h1>
 
 <p align="center">
-  <strong>Sag deiner KI, was du brauchst. Sie begegnet dir da, wo du gerade bist.</strong><br>
+  <strong>KI weiß nicht, wie sie mit neurodivergenten Menschen reden soll. Das bringt es ihr bei.</strong><br>
   Antworten, die so funktionieren wie dein Gehirn. In Claude, ChatGPT, Gemini und Programmier-Tools.<br>
   Für autistische Gehirne und für Gehirne mit ADHS, AuDHD, PDA, Legasthenie, Dyspraxie und vielem mehr. Keine Diagnose nötig. Kostenlos.
 </p>
