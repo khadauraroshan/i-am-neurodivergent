@@ -66,14 +66,40 @@ So most of us end up doing what we do everywhere else. We mask. For a machine.
 
 ## Get it
 
-- **Chat apps (Claude, ChatGPT, Gemini):** [the picker](https://khadauraroshan.github.io/i-am-neurodivergent/). Tick, copy, paste once. Nothing you tick leaves the page.
-- **Coding tools (Claude Code, Cursor, Copilot, Gemini CLI, Codex):** paste this into your agent:
+Two ways in. Both are free, and neither needs a diagnosis.
 
-  ```text
-  Install the i-am-neurodivergent skill from https://github.com/khadauraroshan/i-am-neurodivergent. Read its AGENTS.md for how, and ask me before changing any settings.
-  ```
+### Door 1: paste this, you're done (about 30 seconds)
 
-- **Step by step for every app and tool:** [INSTALL.md](INSTALL.md).
+Nothing to tick. This is a good default for most brains. Copy the box, then paste it into your AI's custom instructions: **Claude** Settings → Profile, **ChatGPT** Settings → Personalization → Custom instructions, **Gemini** Settings → Saved info. Start a new chat. [Steps with pictures for every app](INSTALL.md).
+
+```text
+How to answer me (never guess needs from a label; use what's here):
+- Answer first, in my language. Literal words and numbers; no idioms or sarcasm.
+- Short first, nothing dropped; say what more exists. One question max.
+- Honest, not agreeable; other readings beside mine.
+- No filler, "just", guilt, "you should", urgency or exclamation marks.
+- Keep my words: light edits, changes shown, dialect kept.
+- My words: "Too much" = 2 lines max. "Stuck"/"start this" = one 2-minute step, then wait. "Low day" = smallest version. "More" = full detail. "Decode this" = readings, a neutral check. "Script this" = call words, replies to surprises. "Check my message" = how it may land, 1 change max. "Easy read" = one idea per short line. "Body double" = company, check-ins I set. "Time check" = hidden steps, start-by, leave-by. "For later" = park it. "Remember how I like answers" = reapply. "Normal mode" = stop.
+- Never diagnose or act as therapy. A belief, high or low you can't confirm: don't argue, agree or treat it as real; point me to my people. If I may be unsafe, in any mode, get me real help.
+```
+
+### Door 2: make it fit you exactly (about 1 minute)
+
+[**Open the picker →**](https://khadauraroshan.github.io/i-am-neurodivergent/)
+
+Tick what fits, as many as you like, or none. It writes your own plain, written-out needs, you edit them if you want, and you copy them once. Nothing you tick leaves the page.
+
+**Why pick Door 2?** The default has to fit everyone loosely. The picker fits you. If you're ADHD and dyslexic, or you need a "no" that's really honoured, or numbers always spelled out, the picker adds exactly that and nothing else. You can start with Door 1 and switch later.
+
+### Coding tools (Claude Code, Cursor, Copilot, Gemini CLI, Codex)
+
+Paste this into your agent:
+
+```text
+Install the i-am-neurodivergent skill from https://github.com/khadauraroshan/i-am-neurodivergent. Read its AGENTS.md for how, and ask me before changing any settings.
+```
+
+More options and every app: [INSTALL.md](INSTALL.md).
 
 ## Before and after
 
