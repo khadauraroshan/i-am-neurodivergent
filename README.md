@@ -11,17 +11,22 @@
 </p>
 
 <p align="center">
+  <sub>Free, open-source custom instructions, system prompt and agent skill for <strong>ChatGPT</strong>, <strong>Claude</strong>, <strong>Gemini</strong>, <strong>Claude Code</strong>, <strong>Cursor</strong>, <strong>Codex</strong> and <strong>GitHub Copilot</strong>.</sub>
+</p>
+
+<p align="center">
   <a href="https://khadauraroshan.github.io/i-am-neurodivergent/"><strong>Make yours in one minute →</strong></a>
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-FFF500?style=for-the-badge&logo=opensourceinitiative&logoColor=black" alt="MIT licence"></a>
-  <a href="INSTALL.md"><img src="https://img.shields.io/badge/Claude-works-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Works in Claude"></a>
-  <a href="INSTALL.md"><img src="https://img.shields.io/badge/ChatGPT-works-10A37F?style=for-the-badge" alt="Works in ChatGPT"></a>
-  <a href="INSTALL.md"><img src="https://img.shields.io/badge/Gemini-works-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Works in Gemini"></a>
+  <a href="LICENSE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/licence.svg"><img src="assets/badges/licence-light.svg" alt="MIT licence" height="48"></picture></a>
+  <a href="INSTALL.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/claude.svg"><img src="assets/badges/claude-light.svg" alt="Works in Claude" height="48"></picture></a>
+  <a href="INSTALL.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/chatgpt.svg"><img src="assets/badges/chatgpt-light.svg" alt="Works in ChatGPT" height="48"></picture></a>
+  <a href="INSTALL.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/gemini.svg"><img src="assets/badges/gemini-light.svg" alt="Works in Gemini" height="48"></picture></a>
   <br>
-  <a href="evals/RESULTS.md"><img src="https://img.shields.io/badge/%F0%9F%A7%AA_tests-published-161616?style=for-the-badge" alt="Test results published"></a>
-  <a href="evidence/README.md"><img src="https://img.shields.io/badge/%F0%9F%93%9A_every_rule-has_a_source-161616?style=for-the-badge" alt="Every rule has a source"></a>
+  <a href="evals/RESULTS.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/tests.svg"><img src="assets/badges/tests-light.svg" alt="Test results published" height="48"></picture></a>
+  <a href="evidence/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/sources.svg"><img src="assets/badges/sources-light.svg" alt="Every rule has a source" height="48"></picture></a>
+  <a href="PRIVACY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/private.svg"><img src="assets/badges/private-light.svg" alt="Free, no account, no tracking" height="48"></picture></a>
 </p>
 
 <p align="center">
@@ -212,6 +217,12 @@ Pick as many as fit. People carry more than one. Where two needs clash, it shows
 **Does my AI find out I'm neurodivergent?** Your text describes what helps, not a label. What you share beyond that is up to you.
 
 **Will it make my AI less capable?** It changes the shape of answers, not what the AI knows, and "more" gets you everything. Shorter answers can leave less in the first reply: in our tests the short paste-in scored a little lower on helpfulness than a plain AI, while the full skill scored about the same. [The numbers](evals/RESULTS.md).
+
+**Is there a ChatGPT custom instructions prompt for ADHD or autism?** Yes, this is one. Use [the picker](https://khadauraroshan.github.io/i-am-neurodivergent/) to tick what fits (ADHD, autistic, AuDHD, PDA, dyslexic, dyspraxic and more), then paste the text into ChatGPT's Custom instructions. [Step by step](INSTALL.md).
+
+**How do I set up Claude or Gemini for ADHD, autism or dyslexia?** Same picker, same paste. Claude and Gemini both have a place for custom instructions or preferences, and [INSTALL.md](INSTALL.md) shows where, app by app.
+
+**Can I use it in Claude Code, Cursor, Codex or Copilot?** Yes. Paste the one-line install from the Get it section into your coding agent and it sets itself up.
 
 **Does it work in my language?** Yes. It answers in the language you write in. The picker page is in English for now.
 

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://khadauraroshan.github.io/i-am-neurodivergent/sitemap.xml
