@@ -15,8 +15,8 @@ The community evidence was gathered in December 2026 from about 2,200 quotes acr
 
 | Finding | Source | Strength |
 |---|---|---|
-| Saying "I'm autistic" made AI advice more cautious and more stereotyped across 345,000 answers from six models. One model told people to decline a social invitation 74% of the time, against 16% without the disclosure. | [Wohn et al., CHI 2026](https://arxiv.org/html/2601.12690) | Strong |
-| Stating a neurodivergent identity alone didn't reduce masking-reinforcing replies. Four explicit written-out needs did, in both GPT and Claude. The same needs made answers somewhat longer. Scored by AI judges, not by neurodivergent people. | [NDBench, Gupta & Buryi, May 2026](https://arxiv.org/abs/2605.00113) | Some |
+| Saying "I'm autistic" made AI advice more cautious and more stereotyped across 345,000 answers from six models. Disclosure made models about 2.4 times more likely to advise declining a social invitation. For Claude 3.5 Haiku it was 74.4% (892 of 1,200) against 15.5% (186 of 1,200) without it. Older models, one-sentence disclosure. | [Wohn et al., CHI 2026](https://arxiv.org/abs/2601.12690), [Virginia Tech summary](https://news.vt.edu/articles/2026/04/eng-cs-autism-AI-advice-personalization-or-bias.html) | Strong |
+| Stating a neurodivergent identity alone didn't reduce masking-reinforcing replies. Four explicit written-out directives did: masking-reinforcement fell 36% (GPT, 0.78 to 0.50) and 44% (Claude, 0.56 to 0.31); the label alone moved it from 0.78 to 0.76 and 0.56 to 0.58. The same directives made answers longer and more structured. Two models, 576 outputs, a preprint, scored by AI judges (only 2 of 6 rubric dimensions reliable), not by neurodivergent people. | [NDBench, Gupta & Buryi, May 2026](https://arxiv.org/abs/2605.00113) | Some |
 | Identity prompts led models to mirror stereotypes; needs-based instructions changed format as asked. Tested on one model family. | [NeuroDivBench dataset](https://huggingface.co/datasets/Lamir007/NeuroDivBench) | Some |
 | People want to plan ahead and adjust in the moment, and to choose for themselves. | [Mack & McDonnell](https://par.nsf.gov/servlets/purl/10354105), [Carik et al.](https://arxiv.org/html/2410.06336v1) | Some |
 
@@ -25,7 +25,7 @@ The community evidence was gathered in December 2026 from about 2,200 quotes acr
 | Rule | Source | Strength |
 |---|---|---|
 | Honest, not agreeable | AI models affirm users about 49% more than humans do, even when the user is in the wrong. 11 models, about 2,400 people. [Cheng, Jurafsky et al., *Science*, March 2026](https://www.science.org/doi/10.1126/science.aec8352). "Don't just validate me" came up in 36 autistic and ADHD threads. | Strong |
-| Keep their words | The top complaint in a study of autistic and dyslexic AI users (43%) was AI making them not sound like themselves, which they called automated masking. [Carik et al.](https://arxiv.org/html/2410.06336v1) | Some |
+| Keep their words | Lack of personal voice was the top challenge among autistic users in a study of neurodivergent AI users (43.5% of their challenge discussions; 60% for social anxiety), which they described as a kind of automated masking. [Carik et al.](https://arxiv.org/html/2410.06336v1) | Some |
 | Never "correct" dialect | Models answered people writing in non-"standard" English varieties with more stereotyping, condescension and demeaning content. [Fleisig et al.](https://arxiv.org/html/2406.08818). Black users of AI writing tools described having their voice flattened. [CSCW 2025](https://arxiv.org/html/2505.00821v1) | Strong |
 | Short first, depth one step away | Short and scannable was a top ADHD ask (22 threads). Autistic users asked for depth never to be cut (13 threads on deep interests). Both are met by layering. | Some |
 | One question at a time, answer first | Among the most repeated shared instructions: brief answers, readable structure, lead with the next action. | Some |

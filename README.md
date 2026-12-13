@@ -50,9 +50,9 @@
 
 Telling your AI you're neurodivergent can make it worse for you.
 
-In one 2026 study of 345,000 answers from six AI models, saying "I'm autistic" got advice that was more cautious and more stereotyped. One model told people to turn down a social invitation 74% of the time, against 16% for people who didn't say it ([Wohn et al., CHI 2026](https://arxiv.org/html/2601.12690)).
+In one 2026 study of 345,000 answers from six AI models, saying "I'm autistic" got advice that was more cautious and more stereotyped. Across the six models, saying it made them about 2.4 times more likely to advise declining a social invitation. For one model (Claude 3.5 Haiku) it was 74.4% of the time, against 15.5% for people who didn't say it ([Wohn et al., CHI 2026](https://arxiv.org/abs/2601.12690); [Virginia Tech summary](https://news.vt.edu/articles/2026/04/eng-cs-autism-AI-advice-personalization-or-bias.html)). The study tested older models with a one-sentence disclosure, so treat it as a warning about labels, not a ranking of today's AI.
 
-A second 2026 study found that saying the label on its own didn't stop the AI pushing people to mask. Writing out what you actually need did ([Gupta & Buryi, 2026](https://arxiv.org/abs/2605.00113)).
+A second 2026 study found that saying the label on its own didn't stop the AI pushing people to mask. Writing out what you actually need did: with four explicit written directives, replies that pushed people to conform dropped 36% (GPT) and 44% (Claude), while the label alone changed almost nothing. It's a preprint with two models and AI judges ([Gupta & Buryi, 2026](https://arxiv.org/abs/2605.00113)).
 
 So most of us end up doing what we do everywhere else. We mask. For a machine.
 
