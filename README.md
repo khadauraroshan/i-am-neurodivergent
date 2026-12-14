@@ -114,7 +114,100 @@ More options and every app: [INSTALL.md](INSTALL.md).
 
 ## Before and after
 
-Same AI model (Claude Sonnet), same message, nothing edited. The only difference is this project.
+Same AI model (Claude Sonnet), same message, nothing edited. The only difference is this project. Three everyday messages: a stalled project, a busy parent making content, and a tax return. The first two use the short paste-in, the same text people copy from the picker.
+
+**The message:** *"my side project has been half done for 2 months and i keep starting new ones instead. how do i actually finish it"*
+
+<table>
+<tr><th>Without it: 400 words, 0 questions</th><th>With it: 137 words, 1 questions</th></tr>
+<tr><td valign="top">
+
+Starting new projects feels better than finishing old ones because the new one is all exciting decisions, while the old one is the grind: edge cases, polish, deploying. Here's what works:
+
+**1. Define "done" in writing, today**
+"Half done" is vague, and a vague target never gets hit. Write a short list of what must exist for v1 to ship, with a hard cap of 5-7 items. Anything else goes in a "v2" list you're not allowed to touch.
+
+**2. Cut scope**
+Look at what's left and ask what the smallest version is that you'd be OK showing someone. Most side projects stall because the finish line keeps moving. Cut features aggressively.
+
+**3. Find out why it stalled**
+- **A boring or hard part you're avoiding** (auth, deployment, design): do that part first, in a timeboxed session. Dread usually shrinks once you start.
+- **You lost interest**: decide honestly whether it's worth finishing. If not, close it deliberately and write a two-line note on why. That's a legitimate outcome, and it's different from drifting away.
+- **You don't know what to do next**: break the remaining work into tasks small enough to finish in under an hour.
+
+**4. Put new ideas in a parking lot**
+When a new idea hits, write it in a note and go back to the project. Ideas keep, and you can pick one up after you ship. The rule: no new project until this one is shipped or deliberately killed.
+
+**5. Make progress daily and visible**
+Work on it for even 30 minutes a day, and stop mid-task so it's easy to resume. Track the checklist where you'll see it. Crossing items off builds momentum, which is what new projects give you for free.
+
+**6. Add external pressure**
+Tell a friend or post publicly that you'll ship by a specific date. Even a low-stakes deadline helps a lot, because solo projects have none by default.
+
+**7. Ship it ugly**
+Deploy it, share the link, and get a couple of people to look at it. Finishing is a lot more motivating when someone responds, and that feedback can fuel the next iteration.
+
+If you tell me what the project is and what's left, I can help you turn it into a concrete "done" list and a 2-week plan. If it's on your machine, I can also look through the code to see where it actually stands.
+
+</td><td valign="top">
+
+Make the finish line smaller, then do only that.
+
+1. Write down what is left, in one list.
+2. Mark the least that would make the project "done enough" to use or share.
+3. Cut everything else to a "later" list.
+4. Pick the first item on the remaining list and do only that.
+
+New projects feel easier because the start has fewer problems and gives faster rewards. The last part of a project is often slower and less fun. That is common, and it does not say anything bad about you.
+
+Another reading: the project may not interest you anymore. Closing it on purpose, and writing down what you learned, is also a way to finish.
+
+I can also give more detail on any step, or help make the list.
+
+What is left on the project?
+
+</td></tr>
+</table>
+
+**The message:** *"baby is napping for 40 mins. i need to film a reel, write the caption and answer dms and my brain is static. where do i start"*
+
+<table>
+<tr><th>Without it: 224 words, 0 questions</th><th>With it: 64 words, 0 questions</th></tr>
+<tr><td valign="top">
+
+Start with the reel, since it's the only task that needs the baby asleep (quiet, good light, no interruptions). Captions and DMs can be done one-handed later.
+
+**Minutes 0-5: Set up**
+- Phone on a stack of books or a tripod, facing the window for light.
+- Pick one idea and one take. Don't plan beyond that.
+
+**Minutes 5-20: Film**
+- Do 2-3 takes max. The second one is usually the best.
+- Watch it once. If it's 80% fine, keep it. Done beats perfect.
+
+**Minutes 20-30: Caption**
+- Write it badly first. Use 3 lines: a hook, one real thing, a question or call to action.
+- Skip hashtag research and just reuse your usual set.
+- Schedule it or save it as a draft so you don't have to decide when to post right now.
+
+**Minutes 30-40: DMs**
+- Reply to the ones that matter first: customers, collaborators, anything time-sensitive.
+- For the rest, send short replies, or skip them until tomorrow. Nobody expects a perfect answer.
+
+**If you run short on time:** film the reel and save the caption for later. Captions can be written in the cracks (feeding, waiting in line), but filming can't.
+
+If you tell me what the reel is about, I can draft the caption and a few DM replies now so you only have to film.
+
+</td><td valign="top">
+
+Start with the reel. The caption needs the reel, and DMs can wait or be done later with one hand.
+
+**2-minute step:** Put your phone where you will film and open the camera. Do not film yet.
+
+After that, the next steps are: film, write the caption, answer DMs. Tell me when the phone is set and I will give you the next step.
+
+</td></tr>
+</table>
 
 **The message:** *"i have to do my tax return and i literally cannot start. its been on my list for 3 weeks"*
 

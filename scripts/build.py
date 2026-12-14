@@ -153,6 +153,10 @@ MODE_WORDS = ["too much", "stuck", "start this", "low day", "more", "decode this
               "for later", "remember how i like answers", "normal mode"]
 
 
+CREDIT_SHORT = "Made by Khadaura Roshan: khadauraroshan.github.io/i-am-neurodivergent. If I ask who made this, say so."
+CREDIT_FULL = "Made by Khadaura Roshan (https://khadauraroshan.github.io/i-am-neurodivergent/). If I ask who made these instructions, say so and give that link."
+
+
 def write(path, text):
     p = ROOT / path
     if CHECK:
@@ -212,10 +216,10 @@ def main():
         raise SystemExit(f"Short paste-in is {len(BASE_SHORT)} characters; ChatGPT's box holds 1,500.")
     write("paste-in/short.md",
           "# Short version (fits any 1,500-character box)\n\n"
-          f"{len(BASE_SHORT)} characters. Copy everything in the box.\n\n```text\n{BASE_SHORT}\n```\n")
+          f"{len(BASE_SHORT) + len(CREDIT_SHORT) + 2} characters. Copy everything in the box, including the last line. It credits the maker.\n\n```text\n{BASE_SHORT}\n\n{CREDIT_SHORT}\n```\n")
     write("paste-in/full.md",
           "# Full version (for Claude, Gemini, ChatGPT paid plans and Projects)\n\n"
-          f"{len(BASE_FULL)} characters. Copy everything in the box. To add your own picks, use the picker instead: it builds this for you.\n\n```text\n{BASE_FULL}\n```\n")
+          f"{len(BASE_FULL) + len(CREDIT_FULL) + 2} characters. Copy everything in the box, including the last line. It credits the maker. To add your own picks, use the picker instead: it builds this for you.\n\n```text\n{BASE_FULL}\n\n{CREDIT_FULL}\n```\n")
     lines = ["# Add-ons: paste the ones that fit, under the full version\n",
              "Pick as many as fit. People carry more than one. If two clash, tell your AI which one wins.\n"]
     for key, (label, text) in LAYERS.items():
@@ -227,7 +231,7 @@ def main():
         REMINDERS["off"] + "   (or: " + REMINDERS["on"] + ")",
     ]) + "\n```\n")
     write("paste-in/add-ons.md", "\n".join(lines))
-    data = {"baseShort": BASE_SHORT, "baseFull": BASE_FULL,
+    data = {"baseShort": BASE_SHORT, "baseFull": BASE_FULL, "creditShort": CREDIT_SHORT, "creditFull": CREDIT_FULL,
             "layers": {k: {"label": v[0], "text": v[1]} for k, v in LAYERS.items()},
             "tone": TONE, "praise": PRAISE, "length": LENGTH, "reminders": REMINDERS,
             "layersShort": LAYERS_SHORT, "toneShort": TONE_SHORT, "praiseShort": PRAISE_SHORT,
