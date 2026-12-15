@@ -63,7 +63,7 @@ So most of us end up doing what we do everywhere else. We mask. For a machine.
 
 ## See it
 
-Same Claude Sonnet 5.5, same message, two real chats. On the left, no instructions. On the right, with i-am-neurodivergent. Nothing is edited or retyped: these are screenshots of the actual replies, a few seconds apart, so it plays like a slideshow, not a screen video.
+Same Claude Sonnet 5.5, same message, four real chats side by side (a tax return, a podcast plan, a baby who naps 40 minutes, a 23-item to-do list). On the left, no instructions. On the right, with i-am-neurodivergent. Nothing is edited or retyped: these are screenshots of the actual replies, a few seconds apart, so it plays like a slideshow, not a screen video.
 
 [![Side by side: Claude Sonnet with and without i-am-neurodivergent. Click to play.](assets/demo/poster.png)](https://github.com/khadauraroshan/i-am-neurodivergent/blob/main/assets/demo/side-by-side.mp4)
 
